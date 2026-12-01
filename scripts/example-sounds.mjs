@@ -4,7 +4,7 @@
 //   npm run examples:sounds
 //
 // It writes jump.wav and land.wav to examples/assets/sounds (the browser examples) and to
-// godot/examples/sounds (Godot can only load files inside its own project). Both are 16-bit mono
+// examples/godot/examples/sounds (Godot can only load files inside its own project). Both are 16-bit mono
 // WAV at 22 050 Hz, a fraction of a second long. Replace them with your own if you like: the
 // examples only need the file names.
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -68,7 +68,7 @@ function wav(samples) {
 }
 
 const sounds = { 'jump.wav': wav(jump()), 'land.wav': wav(land()) };
-for (const dir of ['examples/assets/sounds', 'godot/examples/sounds']) {
+for (const dir of ['examples/assets/sounds', 'examples/godot/examples/sounds']) {
   mkdirSync(join(ROOT, dir), { recursive: true });
   for (const [name, bytes] of Object.entries(sounds)) writeFileSync(join(ROOT, dir, name), bytes);
   console.log(`wrote ${dir}`);

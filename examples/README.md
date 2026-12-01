@@ -18,22 +18,22 @@ The examples are a **playground**, like PixiJS's: a list of examples down the si
 one's code in an editor, and the example running beside it. Edit the code and it runs again
 (or press Ctrl+Enter); Reset puts it back.
 
-| Example                                                    | Uses                  | Shows                                                                                                                   |
-| ---------------------------------------------------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [canvas/drawing](src/canvas/drawing.js)                    | `@spritebuddy/core`   | The whole drawing rule by hand on a 2D canvas                                                                           |
-| [canvas/sounds](src/canvas/sounds.js)                      | `@spritebuddy/core`   | Frame events with the core Player's `onEvent`, each playing a sound (Web Audio)                                         |
-| [pixi/sprites](src/pixi/sprites.js)                        | `@spritebuddy/pixi`   | Sprites in PixiJS 8, a live-layer hat, clicking to play a jump                                                          |
-| [pixi/sounds](src/pixi/sounds.js)                          | `@spritebuddy/pixi`   | Frame events: the jump's "jump" and "land" events each play a sound (Web Audio)                                         |
-| [pixi/lighting](src/pixi/lighting.js)                      | `@spritebuddy/pixi`   | A candle's point light lighting a slime you move with the cursor keys                                                   |
-| [pixi/stress](src/pixi/stress.js)                          | `@spritebuddy/pixi`   | A lighting stress test: sliders for lights and lit slimes, and a frames-per-second readout                              |
-| [phaser/sprites](src/phaser/sprites.js)                    | `@spritebuddy/phaser` | Sprites in Phaser 4 made with `this.add.spritebuddy`, clicking to play a jump                                           |
-| [phaser/sounds](src/phaser/sounds.js)                      | `@spritebuddy/phaser` | The same frame events playing sounds with Phaser's `this.sound`                                                         |
-| [phaser/lighting](src/phaser/lighting.js)                  | `@spritebuddy/phaser` | The candle lighting with Phaser's own lights                                                                            |
-| [phaser/stress](src/phaser/stress.js)                      | `@spritebuddy/phaser` | The same stress test with Phaser's lights (up to 64 at once)                                                            |
-| [godot/examples](../godot/examples) (linked, not run here) | the Godot addon       | Sprites placed in a scene and made in code, signals; a candle's `PointLight2D` lighting a slime; sounds on frame events |
-| [cocos](cocos) (linked, not run here)                      | `@spritebuddy/cocos`  | Three slimes, a candle-lit slime, and sounds played by frame events, in Cocos Creator 3.8                               |
-| [defold/examples](../defold/examples) (linked)             | the Defold library    | Slimes placed and made by a factory, a candle's point light, frame events playing sounds                                |
-| [unity/examples](../unity/examples) (linked, not run here) | the Unity package     | Sprites placed in a scene and made in code; a candle's Point Light 2D; frame events playing sounds                      |
+| Example                                                 | Uses                  | Shows                                                                                                                   |
+| ------------------------------------------------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| [canvas/drawing](src/canvas/drawing.js)                 | `@spritebuddy/core`   | The whole drawing rule by hand on a 2D canvas                                                                           |
+| [canvas/sounds](src/canvas/sounds.js)                   | `@spritebuddy/core`   | Frame events with the core Player's `onEvent`, each playing a sound (Web Audio)                                         |
+| [pixi/sprites](src/pixi/sprites.js)                     | `@spritebuddy/pixi`   | Sprites in PixiJS 8, a live-layer hat, clicking to play a jump                                                          |
+| [pixi/sounds](src/pixi/sounds.js)                       | `@spritebuddy/pixi`   | Frame events: the jump's "jump" and "land" events each play a sound (Web Audio)                                         |
+| [pixi/lighting](src/pixi/lighting.js)                   | `@spritebuddy/pixi`   | A candle's point light lighting a slime you move with the cursor keys                                                   |
+| [pixi/stress](src/pixi/stress.js)                       | `@spritebuddy/pixi`   | A lighting stress test: sliders for lights and lit slimes, and a frames-per-second readout                              |
+| [phaser/sprites](src/phaser/sprites.js)                 | `@spritebuddy/phaser` | Sprites in Phaser 4 made with `this.add.spritebuddy`, clicking to play a jump                                           |
+| [phaser/sounds](src/phaser/sounds.js)                   | `@spritebuddy/phaser` | The same frame events playing sounds with Phaser's `this.sound`                                                         |
+| [phaser/lighting](src/phaser/lighting.js)               | `@spritebuddy/phaser` | The candle lighting with Phaser's own lights                                                                            |
+| [phaser/stress](src/phaser/stress.js)                   | `@spritebuddy/phaser` | The same stress test with Phaser's lights (up to 64 at once)                                                            |
+| [godot/examples](godot/examples) (linked, not run here) | the Godot addon       | Sprites placed in a scene and made in code, signals; a candle's `PointLight2D` lighting a slime; sounds on frame events |
+| [cocos](cocos/examples) (linked, not run here)          | `@spritebuddy/cocos`  | Three slimes, a candle-lit slime, and sounds played by frame events, in Cocos Creator 3.8                               |
+| [defold/examples](defold/examples) (linked)             | the Defold library    | Slimes placed and made by a factory, a candle's point light, frame events playing sounds                                |
+| [unity/examples](unity/examples) (linked, not run here) | the Unity package     | Sprites placed in a scene and made in code; a candle's Point Light 2D; frame events playing sounds                      |
 
 ## How it fits together
 
@@ -66,19 +66,19 @@ events, `examples/sounds_demo.tscn`.
 
 ## Running the Cocos Creator example
 
-See [cocos/README.md](cocos/README.md): `npm install` and `npm run build` here, `npm install` in
+See [cocos/README.md](cocos/examples/README.md): `npm install` and `npm run build` here, `npm install` in
 `examples/cocos`, then open that folder in Cocos Creator 3.8 and play a scene from
 `assets/scenes`.
 
 ## Running the Defold example
 
 Open `defold/game.project` in the Defold editor and press Project → Build; keys 1, 2 and 3 switch
-between the slimes, the candle light and the frame events. See [defold/README.md](../defold).
+between the slimes, the candle light and the frame events. See [defold/README.md](defold).
 
 ## Running the Unity examples
 
 Open the `unity/examples` folder in Unity Hub with Unity 6, open a scene from
-`Assets/SpriteBuddyExamples/Scenes` and press Play. See [unity/README.md](../unity/README.md).
+`Assets/SpriteBuddyExamples/Scenes` and press Play. See [unity/README.md](unity/README.md).
 
 ## The assets
 

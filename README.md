@@ -8,15 +8,15 @@ lands) for your game to listen for.
 Every runtime reads one file, the [runtime file](docs/format.md) (`<name>.anims.json`, version
 3), plus its sheet image.
 
-| Package                            | For                     | Status       |
-| ---------------------------------- | ----------------------- | ------------ |
-| [`@spritebuddy/core`](core)        | any JavaScript engine   | 0.3.0 on npm |
-| [`@spritebuddy/pixi`](pixi)        | PixiJS 5.3+, 6, 7 and 8 | 0.3.0 on npm |
-| [`@spritebuddy/phaser`](phaser)    | Phaser 3.60+ and 4      | unreleased   |
-| [`addons/spritebuddy`](godot)      | Godot 4.3+              | 0.3.0        |
-| [`@spritebuddy/cocos`](cocos)      | Cocos Creator 3.8       | unreleased   |
-| [`spritebuddy` library](defold)    | Defold                  | unreleased   |
-| [`com.spritebuddy.runtime`](unity) | Unity 6                 | 0.1.0        |
+| Package                                     | For                     | Status       |
+| ------------------------------------------- | ----------------------- | ------------ |
+| [`@spritebuddy/core`](examples/core)        | any JavaScript engine   | 0.3.0 on npm |
+| [`@spritebuddy/pixi`](examples/pixi)        | PixiJS 5.3+, 6, 7 and 8 | 0.3.0 on npm |
+| [`@spritebuddy/phaser`](examples/phaser)    | Phaser 3.60+ and 4      | unreleased   |
+| [`addons/spritebuddy`](examples/godot)      | Godot 4.3+              | 0.3.0        |
+| [`@spritebuddy/cocos`](examples/cocos)      | Cocos Creator 3.8       | unreleased   |
+| [`spritebuddy` library](examples/defold)    | Defold                  | unreleased   |
+| [`com.spritebuddy.runtime`](examples/unity) | Unity 6                 | 0.1.0        |
 
 ## Getting started
 
@@ -42,15 +42,16 @@ npm run check      # format, typecheck, tests with 95% coverage (Pixi and Phaser
 npm run build      # builds every package into its dist/
 npm run examples   # builds, then serves the examples playground at http://localhost:8080/examples/
 npm run examples:site   # puts the playground in site/, ready for any static host
-UPDATE_FIXTURES=1 npx vitest run core/src/golden.test.ts   # after a deliberate change
+UPDATE_FIXTURES=1 npx vitest run examples/core/src/golden.test.ts   # after a deliberate change
 ```
 
-Each engine has its own top-level folder with its runtime and tests: [core](core) (shared by the
-JavaScript runtimes), [pixi](pixi), [phaser](phaser), [cocos](cocos), [godot](godot),
-[defold](defold) and [unity](unity). [examples](examples) holds the browser playground and the
-Cocos project (the Godot, Defold and Unity sample projects sit inside their engine folders),
-[schema](schema) the JSON Schema and golden fixtures, [docs](docs) the format and [scripts](scripts)
-the build helpers.
+The top level is kept small: [docs](docs) (the format), [schema](schema) (its JSON Schema and the
+golden fixtures), [scripts](scripts) (build helpers) and [examples](examples). Each engine has its
+own folder in `examples/`, holding its runtime, tests and sample project:
+[core](examples/core) (shared by the JavaScript runtimes), [pixi](examples/pixi),
+[phaser](examples/phaser), [cocos](examples/cocos), [godot](examples/godot),
+[defold](examples/defold) and [unity](examples/unity). The browser playground sits beside them in
+`examples/`.
 
 Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 

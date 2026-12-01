@@ -61,13 +61,13 @@ describe('example assets', () => {
       const wav = read(`examples/assets/sounds/${name}`);
       expect(wav.subarray(0, 4).toString('latin1'), name).toBe('RIFF');
       expect(wav.subarray(8, 12).toString('latin1'), name).toBe('WAVE');
-      expect(wav.equals(read(`godot/examples/sounds/${name}`)), name).toBe(true);
+      expect(wav.equals(read(`examples/godot/examples/sounds/${name}`)), name).toBe(true);
     }
   });
 
   it('are the same in the Godot lighting example', () => {
     for (const name of ['slime.png', 'slime_n.png', 'slime.anims.json']) {
-      const copy = read(`godot/examples/art/lit/${name}`);
+      const copy = read(`examples/godot/examples/art/lit/${name}`);
       expect(copy.equals(read(`examples/assets/${name}`)), name).toBe(true);
     }
   });
@@ -91,7 +91,7 @@ describe('published packages', () => {
   // work through a bundler. Built files must import `./types.js`.
   it('import their own files with a .js extension', () => {
     for (const pkg of ['core', 'pixi', 'phaser', 'cocos']) {
-      const dir = join(ROOT, pkg, 'src');
+      const dir = join(ROOT, 'examples', pkg, 'src');
       for (const name of readdirSync(dir).filter((f) => /(?<!\.test)\.ts$/.test(f))) {
         const source = readFileSync(join(dir, name), 'utf8');
         const bare = [...source.matchAll(/from '(\.[^']*)'/g)]
@@ -122,14 +122,14 @@ describe('browser examples', () => {
   beforeAll(async () => {
     for (const pkg of ['core', 'pixi', 'phaser']) {
       const out = await build({
-        entryPoints: [join(ROOT, pkg, 'src/index.ts')],
+        entryPoints: [join(ROOT, 'examples', pkg, 'src/index.ts')],
         bundle: true,
         write: false,
         format: 'esm',
         external: ['@spritebuddy/core'],
         logLevel: 'silent',
       });
-      builds.set(`/${pkg}/dist/index.js`, out.outputFiles[0]!.text);
+      builds.set(`/examples/${pkg}/dist/index.js`, out.outputFiles[0]!.text);
     }
     const playground = await build({
       entryPoints: [join(ROOT, 'examples/playground/main.js')],

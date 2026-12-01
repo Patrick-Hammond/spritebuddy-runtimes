@@ -2,10 +2,10 @@ node_modules
 dist
 coverage
 *.tsbuildinfo
-godot/.godot
-core/schema.json
-godot/**/*.uid
-godot/**/*.import
+examples/godot/.godot
+examples/core/schema.json
+examples/godot/**/*.uid
+examples/godot/**/*.import
 site
-defold/build
-defold/.internal
+examples/defold/build
+examples/defold/.internal

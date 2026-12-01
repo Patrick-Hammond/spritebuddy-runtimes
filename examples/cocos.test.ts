@@ -3,13 +3,13 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parseFile } from '@spritebuddy/core';
 // @ts-expect-error: a plain script with no types
-import { compressUuid, DEMOS, HELPERS, scene } from './cocos/tools/make-scenes.mjs';
+import { compressUuid, DEMOS, HELPERS, scene } from './cocos/examples/tools/make-scenes.mjs';
 
 /**
  * Keeps the Cocos Creator example project in step: Cocos Creator itself can't run here, so this
  * checks what it will read.
  */
-const COCOS = join(__dirname, 'cocos');
+const COCOS = join(__dirname, 'cocos/examples');
 const read = (path: string) => readFileSync(join(COCOS, path));
 const json = (path: string) => JSON.parse(read(path).toString('utf8'));
 
