@@ -1,7 +1,7 @@
 # SpriteBuddy in Cocos Creator
 
 A Cocos Creator 3.8 project with three scenes, all playing the slime from
-[`../assets`](../assets) through [`@spritebuddy/cocos`](../../packages/cocos):
+[`../assets`](../assets) through [`@spritebuddy/cocos`](../../cocos):
 
 | Scene                  | Shows                                                                                           |
 | ---------------------- | ----------------------------------------------------------------------------------------------- |
@@ -12,7 +12,7 @@ A Cocos Creator 3.8 project with three scenes, all playing the slime from
 ## Opening it
 
 1. In the repo's root folder: `npm install`, then `npm run build`.
-2. In this folder: `npm install`. It copies the package in from `packages/cocos` (building it)
+2. In this folder: `npm install`. It copies the package in from `cocos/` (building it)
    and fetches `@spritebuddy/core` from npm. Run it again after changing the package.
 3. In Cocos Dashboard, **Add** (or Import) this folder and open it with Cocos Creator 3.8.
 4. Open a scene from `assets/scenes`, then press **Play** (the triangle at the top).

@@ -1,18 +1,18 @@
 {
-  "name": "@spritebuddy/cocos",
+  "name": "@spritebuddy/pixi",
   "version": "0.5.0",
-  "description": "Play SpriteBuddy animations in Cocos Creator 3.8: per-frame timing, offsets, live layers, frame events and normal-mapped lighting.",
+  "description": "Play SpriteBuddy animations in PixiJS 5, 6, 7 and 8: per-frame timing, offsets and live layers.",
   "license": "ISC",
   "author": "Patrick Hammond",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Patrick-Hammond/spritebuddy-runtimes.git",
-    "directory": "packages/cocos"
+    "directory": "pixi"
   },
   "keywords": [
     "spritebuddy",
-    "cocos",
-    "cocos-creator",
+    "pixi",
+    "pixijs",
     "spritesheet",
     "animation",
     "gamedev"
@@ -25,17 +25,28 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "default": "./dist/index.js"
-    },
-    "./effects/spritebuddy-lit.effect": "./effects/spritebuddy-lit.effect"
+      "import": "./dist/index.js"
+    }
   },
   "files": [
-    "dist",
-    "effects"
+    "dist"
   ],
   "dependencies": {
     "@spritebuddy/core": "^0.3.0"
+  },
+  "peerDependencies": {
+    "pixi.js": ">=5.3.0 <9"
+  },
+  "peerDependenciesMeta": {
+    "pixi.js": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "pixi5": "npm:pixi.js@5.3.12",
+    "pixi6": "npm:pixi.js@6.5.10",
+    "pixi7": "npm:pixi.js@7.4.3",
+    "pixi8": "npm:pixi.js@8.22.0"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

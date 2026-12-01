@@ -6,6 +6,6 @@
     "version": "3.8.6"
   },
   "dependencies": {
-    "@spritebuddy/cocos": "file:../../packages/cocos"
+    "@spritebuddy/cocos": "file:../../cocos"
   }
 }

@@ -7,7 +7,7 @@ const schema = JSON.parse(
   readFileSync(join(__dirname, 'spritebuddy-animations.v3.schema.json'), 'utf8'),
 );
 const validate = new Ajv2020({ strict: true, allErrors: true }).compile(schema);
-const fixtures = join(__dirname, '../fixtures');
+const fixtures = join(__dirname, 'fixtures');
 
 describe('JSON Schema', () => {
   it('accepts every fixture', () => {

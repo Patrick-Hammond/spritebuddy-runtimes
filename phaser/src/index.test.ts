@@ -16,7 +16,7 @@ import { mirroredNormalMap, mirrorNormals } from './normals';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const fixture = (name: string) =>
-  JSON.parse(readFileSync(join(__dirname, '../../../fixtures', `${name}.anims.json`), 'utf8'));
+  JSON.parse(readFileSync(join(__dirname, '../../schema/fixtures', `${name}.anims.json`), 'utf8'));
 
 /** Just enough Phaser for the adapter's logic; real rendering is tested in Chromium. */
 function fakePhaser(version: string) {

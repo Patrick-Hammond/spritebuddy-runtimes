@@ -3,7 +3,7 @@ dist
 coverage
 *.tsbuildinfo
 godot/.godot
-packages/*/schema.json
+core/schema.json
 godot/**/*.uid
 godot/**/*.import
 site

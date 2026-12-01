@@ -13,9 +13,9 @@ import { png } from './png.test-util';
  * Renders SpriteBuddy sprites with real PixiJS 5, 6, 7 and 8 in Chromium and checks every pixel
  * against a software render of the format's rules.
  */
-const ROOT = join(__dirname, '../../..');
+const ROOT = join(__dirname, '../..');
 const fixture = (name: string) =>
-  readFileSync(join(ROOT, 'fixtures', `${name}.anims.json`), 'utf8');
+  readFileSync(join(ROOT, 'schema/fixtures', `${name}.anims.json`), 'utf8');
 const VERSIONS = ['pixi5', 'pixi6', 'pixi7', 'pixi8'] as const;
 
 let browser: Browser;
@@ -31,7 +31,7 @@ beforeAll(async () => {
       write: false,
       format: 'iife',
       target: 'es2020',
-      alias: { pixi: v, '@spritebuddy/core': join(ROOT, 'packages/core/src/index.ts') },
+      alias: { pixi: v, '@spritebuddy/core': join(ROOT, 'core/src/index.ts') },
       logLevel: 'silent',
     });
     files.set(`/${v}.js`, { type: 'text/javascript', body: out.outputFiles[0]!.text });

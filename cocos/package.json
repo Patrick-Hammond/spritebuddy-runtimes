@@ -1,17 +1,18 @@
 {
-  "name": "@spritebuddy/core",
-  "version": "0.3.0",
-  "description": "Reads SpriteBuddy animation files and works out what to draw at any moment. No dependencies, any engine.",
+  "name": "@spritebuddy/cocos",
+  "version": "0.5.0",
+  "description": "Play SpriteBuddy animations in Cocos Creator 3.8: per-frame timing, offsets, live layers, frame events and normal-mapped lighting.",
   "license": "ISC",
   "author": "Patrick Hammond",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Patrick-Hammond/spritebuddy-runtimes.git",
-    "directory": "packages/core"
+    "directory": "cocos"
   },
   "keywords": [
     "spritebuddy",
-    "sprites",
+    "cocos",
+    "cocos-creator",
     "spritesheet",
     "animation",
     "gamedev"
@@ -24,16 +25,20 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     },
-    "./schema.json": "./schema.json"
+    "./effects/spritebuddy-lit.effect": "./effects/spritebuddy-lit.effect"
   },
   "files": [
     "dist",
-    "schema.json"
+    "effects"
   ],
+  "dependencies": {
+    "@spritebuddy/core": "^0.3.0"
+  },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json && node -e \"require('node:fs').copyFileSync('../../schema/spritebuddy-animations.v3.schema.json', 'schema.json')\"",
+    "build": "tsc -p tsconfig.build.json",
     "prepack": "npm run build",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   }

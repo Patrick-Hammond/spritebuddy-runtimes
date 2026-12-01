@@ -20,9 +20,9 @@ import { png } from '../../pixi/test/png.test-util';
  * Renders SpriteBuddy sprites with real Phaser 3 and 4 in Chromium and checks every pixel against
  * a software render of the format's rules (and, for lit sprites, of Phaser's own lighting).
  */
-const ROOT = join(__dirname, '../../..');
+const ROOT = join(__dirname, '../..');
 const fixture = (name: string) =>
-  readFileSync(join(ROOT, 'fixtures', `${name}.anims.json`), 'utf8');
+  readFileSync(join(ROOT, 'schema/fixtures', `${name}.anims.json`), 'utf8');
 const VERSIONS = ['phaser3', 'phaser4'] as const;
 
 let browser: Browser;
@@ -37,7 +37,7 @@ beforeAll(async () => {
     write: false,
     format: 'iife',
     target: 'es2020',
-    alias: { '@spritebuddy/core': join(ROOT, 'packages/core/src/index.ts') },
+    alias: { '@spritebuddy/core': join(ROOT, 'core/src/index.ts') },
     logLevel: 'silent',
   });
   files.set('/page.js', { type: 'text/javascript', body: out.outputFiles[0]!.text });

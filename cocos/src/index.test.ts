@@ -18,7 +18,7 @@ import {
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const fixture = (name: string) =>
-  JSON.parse(readFileSync(join(__dirname, '../../../fixtures', `${name}.anims.json`), 'utf8'));
+  JSON.parse(readFileSync(join(__dirname, '../../schema/fixtures', `${name}.anims.json`), 'utf8'));
 
 /** Just enough Cocos Creator for the adapter's logic. */
 function fakeCocos(make: (C: any) => Record<string, unknown> = () => ({})) {

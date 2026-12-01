@@ -1,18 +1,19 @@
 {
-  "name": "@spritebuddy/pixi",
-  "version": "0.5.0",
-  "description": "Play SpriteBuddy animations in PixiJS 5, 6, 7 and 8: per-frame timing, offsets and live layers.",
+  "name": "@spritebuddy/phaser",
+  "version": "0.3.0",
+  "description": "Play SpriteBuddy animations in Phaser 3 and 4: per-frame timing, offsets, live layers and normal-mapped lighting.",
   "license": "ISC",
   "author": "Patrick Hammond",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Patrick-Hammond/spritebuddy-runtimes.git",
-    "directory": "packages/pixi"
+    "directory": "phaser"
   },
   "keywords": [
     "spritebuddy",
-    "pixi",
-    "pixijs",
+    "phaser",
+    "phaser3",
+    "phaser4",
     "spritesheet",
     "animation",
     "gamedev"
@@ -35,18 +36,16 @@
     "@spritebuddy/core": "^0.3.0"
   },
   "peerDependencies": {
-    "pixi.js": ">=5.3.0 <9"
+    "phaser": ">=3.60.0 <5"
   },
   "peerDependenciesMeta": {
-    "pixi.js": {
+    "phaser": {
       "optional": true
     }
   },
   "devDependencies": {
-    "pixi5": "npm:pixi.js@5.3.12",
-    "pixi6": "npm:pixi.js@6.5.10",
-    "pixi7": "npm:pixi.js@7.4.3",
-    "pixi8": "npm:pixi.js@8.22.0"
+    "phaser3": "npm:phaser@3.90.0",
+    "phaser4": "npm:phaser@4.2.1"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

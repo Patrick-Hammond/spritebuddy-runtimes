@@ -56,6 +56,6 @@ this with a 2D canvas, rotation, trim and flips included, in about 60 lines.
 - The JSON Schema ships as `@spritebuddy/core/schema.json`.
 
 Every function is tested against the shared
-[golden tables](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/fixtures), the same ones the PixiJS and Godot runtimes pass.
+[golden tables](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/schema/fixtures), the same ones the PixiJS and Godot runtimes pass.
 
 Licence: ISC.

@@ -97,7 +97,7 @@ so changes to the package show up straight away.
 ## Tests
 
 ```sh
-dotnet run --project unity/tests/Core      # the C# core against the golden tables in fixtures/
+dotnet run --project unity/tests/Core      # the C# core against the golden tables in schema/fixtures/
 dotnet build unity/tests/Compile           # the package and examples against Unity's API
 node scripts/unity-project.mjs             # after adding or moving files: metas and scenes
 ```

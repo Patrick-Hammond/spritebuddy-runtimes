@@ -91,7 +91,7 @@ describe('published packages', () => {
   // work through a bundler. Built files must import `./types.js`.
   it('import their own files with a .js extension', () => {
     for (const pkg of ['core', 'pixi', 'phaser', 'cocos']) {
-      const dir = join(ROOT, 'packages', pkg, 'src');
+      const dir = join(ROOT, pkg, 'src');
       for (const name of readdirSync(dir).filter((f) => /(?<!\.test)\.ts$/.test(f))) {
         const source = readFileSync(join(dir, name), 'utf8');
         const bare = [...source.matchAll(/from '(\.[^']*)'/g)]
@@ -122,14 +122,14 @@ describe('browser examples', () => {
   beforeAll(async () => {
     for (const pkg of ['core', 'pixi', 'phaser']) {
       const out = await build({
-        entryPoints: [join(ROOT, 'packages', pkg, 'src/index.ts')],
+        entryPoints: [join(ROOT, pkg, 'src/index.ts')],
         bundle: true,
         write: false,
         format: 'esm',
         external: ['@spritebuddy/core'],
         logLevel: 'silent',
       });
-      builds.set(`/packages/${pkg}/dist/index.js`, out.outputFiles[0]!.text);
+      builds.set(`/${pkg}/dist/index.js`, out.outputFiles[0]!.text);
     }
     const playground = await build({
       entryPoints: [join(ROOT, 'examples/playground/main.js')],

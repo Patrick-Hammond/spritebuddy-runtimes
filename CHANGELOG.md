@@ -4,6 +4,9 @@ All runtimes share one version while they are below 1.0.
 
 ## Unreleased
 
+- Repo layout: the npm packages moved from `packages/<name>` to top-level `core/`, `pixi/`,
+  `phaser/` and `cocos/`, beside `godot/`, `defold/` and `unity/`; the golden fixtures moved to
+  `schema/fixtures/`. Package names and contents are unchanged.
 - New runtime, `@spritebuddy/cocos`, for Cocos Creator 3.8: `sb.load('path/name.anims')` loads a
   runtime file with its sheet and normal map from a bundle, and `sheet.sprite(parent, animation)`
   makes a node with a `SpriteBuddySprite` component that plays it with per-frame timing, loop

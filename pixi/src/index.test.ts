@@ -143,10 +143,10 @@ function fakePixi(version: 6 | 7 | 8) {
 }
 
 const json = JSON.parse(
-  readFileSync(join(__dirname, '../../../fixtures/layers.anims.json'), 'utf8'),
+  readFileSync(join(__dirname, '../../schema/fixtures/layers.anims.json'), 'utf8'),
 ) as Record<string, unknown>;
 const packed = JSON.parse(
-  readFileSync(join(__dirname, '../../../fixtures/packed.anims.json'), 'utf8'),
+  readFileSync(join(__dirname, '../../schema/fixtures/packed.anims.json'), 'utf8'),
 ) as Record<string, unknown>;
 
 afterEach(() => vi.unstubAllGlobals());
@@ -333,7 +333,7 @@ describe('spriteBuddy', () => {
 
 describe('normal maps', () => {
   const lit = JSON.parse(
-    readFileSync(join(__dirname, '../../../fixtures/normals.anims.json'), 'utf8'),
+    readFileSync(join(__dirname, '../../schema/fixtures/normals.anims.json'), 'utf8'),
   ) as Record<string, unknown>;
 
   it('cuts normal textures exactly like the frames, and destroys them with the sheet', () => {
@@ -443,7 +443,7 @@ describe('frame events', () => {
 
 describe('lit sprites', () => {
   const knight = JSON.parse(
-    readFileSync(join(__dirname, '../../../fixtures/normals.anims.json'), 'utf8'),
+    readFileSync(join(__dirname, '../../schema/fixtures/normals.anims.json'), 'utf8'),
   ) as Record<string, unknown>;
   type Uniforms = { uniforms: Record<string, any> }; // eslint-disable-line @typescript-eslint/no-explicit-any
 
