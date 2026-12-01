@@ -4,10 +4,12 @@ All runtimes share one version while they are below 1.0.
 
 ## Unreleased
 
-- Repo layout: every engine now has its own folder in `examples/`, holding its runtime, tests and
-  sample project: `examples/core`, `pixi`, `phaser`, `cocos`, `godot`, `defold` and `unity`. The
-  golden fixtures moved to `schema/fixtures/`. npm package names and contents are unchanged. The
-  Unity package's git URL is now `...spritebuddy-runtimes.git?path=/examples/unity/com.spritebuddy.runtime`.
+- Repo layout: one folder per engine in `runtimes/` (`core`, `pixi`, `phaser`, `cocos`, `godot`,
+  `defold`, `unity`). The npm runtimes split into `package/` and `examples/`; Godot, Defold and
+  Unity keep their addon, library or package beside `examples/`. The browser playground moved to
+  `playground/` and the golden fixtures to `schema/fixtures/`. npm package names and contents are
+  unchanged. The Unity package's git URL is now
+  `https://github.com/Patrick-Hammond/spritebuddy-runtimes.git?path=/runtimes/unity/package`.
 - New runtime, `@spritebuddy/cocos`, for Cocos Creator 3.8: `sb.load('path/name.anims')` loads a
   runtime file with its sheet and normal map from a bundle, and `sheet.sprite(parent, animation)`
   makes a node with a `SpriteBuddySprite` component that plays it with per-frame timing, loop

@@ -31,9 +31,9 @@ jobs:
           unzip -q godot.zip
           mv Godot_v*_linux.x86_64 godot-bin
       - name: Import the test project
-        run: ./godot-bin --headless --path examples/godot --import || true
+        run: ./godot-bin --headless --path runtimes/godot --import || true
       - name: Run the addon tests
-        run: ./godot-bin --headless --path examples/godot -s tests/run_tests.gd
+        run: ./godot-bin --headless --path runtimes/godot -s tests/run_tests.gd
 
   defold:
     runs-on: ubuntu-latest
@@ -52,12 +52,12 @@ jobs:
           chmod +x engine/*
           sudo apt-get update -q && sudo apt-get install -y -q xvfb libglu1-mesa libopenal1
       - name: Build the examples and the tests
-        working-directory: examples/defold
+        working-directory: runtimes/defold
         run: |
           java -jar ../../bob.jar --platform x86_64-linux --variant debug build
           java -jar ../../bob.jar --platform x86_64-linux --variant debug --settings tests/tests.settings --output build/tests build
       - name: Run the library tests in the engine
-        working-directory: examples/defold
+        working-directory: runtimes/defold
         run: LD_LIBRARY_PATH=../../engine xvfb-run -a ../../engine/dmengine build/tests/game.projectc
 
   unity:
@@ -68,6 +68,6 @@ jobs:
         with:
           dotnet-version: '8.0.x'
       - name: Test the C# core against the fixtures
-        run: dotnet run --project examples/unity/tests/Core
+        run: dotnet run --project runtimes/unity/tests/Core
       - name: Compile the package and examples against Unity's API
-        run: dotnet build examples/unity/tests/Compile
+        run: dotnet build runtimes/unity/tests/Compile

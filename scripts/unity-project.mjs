@@ -2,7 +2,7 @@
 // package and the example project's Assets (Unity needs them, and a package installed from git
 // can't make its own), and the example scenes, which point at those metas' GUIDs. GUIDs come
 // from each file's path, so they never change. Run after adding, moving or removing a file
-// under examples/unity/:
+// under runtimes/unity/:
 //
 //   node scripts/unity-project.mjs            # adds missing metas and scenes, removes stale metas
 //   node scripts/unity-project.mjs --scenes   # also writes the scenes over any saved in Unity
@@ -15,8 +15,11 @@ import { existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync 
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-// Paths below start at unity/ (they seed the GUIDs, so they stay as they were); files live in examples/.
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', 'examples');
+// Paths below are the ones the files had when the GUIDs were first made (unity/com.spritebuddy.runtime,
+// unity/examples): they seed the GUIDs, so they stay. disk() says where each file lives now.
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', 'runtimes');
+const disk = (path) =>
+  join(ROOT, path.replace(/^unity\/com\.spritebuddy\.runtime(?=\/|$)/, 'unity/package'));
 const PACKAGE = 'unity/com.spritebuddy.runtime';
 const ASSETS = 'unity/examples/Assets';
 const EXAMPLES = `${ASSETS}/SpriteBuddyExamples`;
@@ -389,10 +392,10 @@ function metas(scenes) {
   // Scenes get metas even before they're first written.
   for (const path of scenes.keys()) files.set(`${path}.meta`, meta(path, false));
   const walk = (dir) => {
-    for (const name of readdirSync(join(ROOT, dir)).sort()) {
+    for (const name of readdirSync(disk(dir)).sort()) {
       const path = `${dir}/${name}`;
       if (name.endsWith('.meta') || name.startsWith('.') || SKIP.has(path)) continue;
-      const folder = statSync(join(ROOT, path)).isDirectory();
+      const folder = statSync(disk(path)).isDirectory();
       files.set(`${path}.meta`, meta(path, folder));
       if (folder) walk(path);
     }
@@ -406,10 +409,10 @@ function metas(scenes) {
 function orphans(files) {
   const found = [];
   const walk = (dir) => {
-    for (const name of readdirSync(join(ROOT, dir))) {
+    for (const name of readdirSync(disk(dir))) {
       const path = `${dir}/${name}`;
       if (SKIP.has(path) || SKIP.has(path.replace(/\.meta$/, ''))) continue;
-      if (statSync(join(ROOT, path)).isDirectory()) walk(path);
+      if (statSync(disk(path)).isDirectory()) walk(path);
       else if (name.endsWith('.meta') && !files.has(path)) found.push(path);
     }
   };
@@ -425,11 +428,10 @@ export function check() {
   const scenes = SCENES();
   const files = metas(scenes);
   const problems = [];
-  for (const path of scenes.keys())
-    if (!existsSync(join(ROOT, path))) problems.push(`missing: ${path}`);
+  for (const path of scenes.keys()) if (!existsSync(disk(path))) problems.push(`missing: ${path}`);
   for (const [path, text] of files) {
-    if (!existsSync(join(ROOT, path))) problems.push(`missing: ${path}`);
-    else if (guidIn(readFileSync(join(ROOT, path), 'utf8')) !== guidIn(text))
+    if (!existsSync(disk(path))) problems.push(`missing: ${path}`);
+    else if (guidIn(readFileSync(disk(path), 'utf8')) !== guidIn(text))
       problems.push(`wrong GUID: ${path}`);
   }
   for (const path of orphans(files)) problems.push(`left over: ${path}`);
@@ -449,14 +451,14 @@ if (process.argv[1] && relative(process.argv[1], fileURLToPath(import.meta.url))
     const scenes = SCENES();
     let written = 0;
     for (const [path, text] of scenes) {
-      if (existsSync(join(ROOT, path)) && !process.argv.includes('--scenes')) continue;
-      writeFileSync(join(ROOT, path), text);
+      if (existsSync(disk(path)) && !process.argv.includes('--scenes')) continue;
+      writeFileSync(disk(path), text);
       written++;
     }
     const files = metas(scenes);
-    for (const path of orphans(files)) rmSync(join(ROOT, path));
+    for (const path of orphans(files)) rmSync(disk(path));
     for (const [path, text] of files) {
-      const full = join(ROOT, path);
+      const full = disk(path);
       if (existsSync(full) && guidIn(readFileSync(full, 'utf8')) === guidIn(text)) continue;
       writeFileSync(full, text);
       written++;
