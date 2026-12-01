@@ -31,7 +31,7 @@ if (process.argv.includes('--site')) {
     cpSync(from, join(SITE, path), { recursive: true, filter });
   };
   copy('examples', (path) => !path.endsWith('.test.ts') && !path.endsWith('.md'));
-  for (const pkg of ['core', 'pixi', 'phaser']) copy(`packages/${pkg}/dist`);
+  for (const pkg of ['core', 'pixi', 'phaser']) copy(`${pkg}/dist`);
   copy('node_modules/pixi8/dist/pixi.mjs');
   copy('node_modules/phaser4/dist/phaser.esm.js');
   writeFileSync(

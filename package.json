@@ -4,7 +4,10 @@
   "license": "ISC",
   "type": "module",
   "workspaces": [
-    "packages/*"
+    "core",
+    "pixi",
+    "phaser",
+    "cocos"
   ],
   "engines": {
     "node": ">=20"

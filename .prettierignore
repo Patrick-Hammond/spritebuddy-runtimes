@@ -1,8 +1,8 @@
 node_modules
 dist
 coverage
-packages/*/schema.json
-fixtures/*.expected.json
+core/schema.json
+schema/fixtures/*.expected.json
 site
 examples/cocos/library
 examples/cocos/temp

@@ -11,7 +11,7 @@ import type { AnimationDef, SpriteBuddyFile } from './types';
  * set of times and where each part is drawn. Run with UPDATE_FIXTURES=1 to rewrite them after a
  * deliberate change, then check the diff by hand.
  */
-const DIR = join(__dirname, '../../../fixtures');
+const DIR = join(__dirname, '../../schema/fixtures');
 
 /** Every frame boundary, the ms before it, over two and a half cycles, plus a far-off time. */
 function sampleTimes(anim: AnimationDef): number[] {

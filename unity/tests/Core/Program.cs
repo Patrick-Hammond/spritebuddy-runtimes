@@ -6,7 +6,7 @@ using SpriteBuddy;
 
 /// Tests the Unity package's core (Runtime/Core) without Unity:
 ///   dotnet run --project unity/tests/Core
-/// Checks every fixture in fixtures/ against its golden table, the file checks, the player and
+/// Checks every fixture in schema/fixtures/ against its golden table, the file checks, the player and
 /// where parts are placed. Exits with 1 if any check fails.
 static class Program
 {
@@ -16,7 +16,7 @@ static class Program
     static int Main(string[] args)
     {
         var root = args.Length > 0 ? args[0] : FindRoot();
-        var fixtures = Path.Combine(root, "fixtures");
+        var fixtures = Path.Combine(root, "schema", "fixtures");
         foreach (var path in Directory.GetFiles(fixtures, "*.anims.json").OrderBy(p => p, StringComparer.Ordinal))
             CheckFixture(path);
         CheckJson();
@@ -31,8 +31,8 @@ static class Program
     static string FindRoot()
     {
         var dir = AppContext.BaseDirectory;
-        while (dir != null && !Directory.Exists(Path.Combine(dir, "fixtures"))) dir = Path.GetDirectoryName(dir);
-        return dir ?? throw new Exception("can't find the repository's fixtures/ folder; pass the repository root");
+        while (dir != null && !Directory.Exists(Path.Combine(dir, "schema", "fixtures"))) dir = Path.GetDirectoryName(dir);
+        return dir ?? throw new Exception("can't find the repository's schema/fixtures/ folder; pass the repository root");
     }
 
     static void Expect(bool condition, string message)

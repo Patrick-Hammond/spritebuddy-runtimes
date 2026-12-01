@@ -43,10 +43,7 @@ describe('the lit effect', () => {
 
   it('keeps the package and the copy in the Cocos example the same', () => {
     const copy = readFileSync(
-      join(
-        __dirname,
-        '../../../examples/cocos/assets/resources/spritebuddy/spritebuddy-lit.effect',
-      ),
+      join(__dirname, '../../examples/cocos/assets/resources/spritebuddy/spritebuddy-lit.effect'),
       'utf8',
     );
     expect(copy).toBe(EFFECT);

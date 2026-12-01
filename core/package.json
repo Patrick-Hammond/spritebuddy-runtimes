@@ -1,19 +1,17 @@
 {
-  "name": "@spritebuddy/phaser",
+  "name": "@spritebuddy/core",
   "version": "0.3.0",
-  "description": "Play SpriteBuddy animations in Phaser 3 and 4: per-frame timing, offsets, live layers and normal-mapped lighting.",
+  "description": "Reads SpriteBuddy animation files and works out what to draw at any moment. No dependencies, any engine.",
   "license": "ISC",
   "author": "Patrick Hammond",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Patrick-Hammond/spritebuddy-runtimes.git",
-    "directory": "packages/phaser"
+    "directory": "core"
   },
   "keywords": [
     "spritebuddy",
-    "phaser",
-    "phaser3",
-    "phaser4",
+    "sprites",
     "spritesheet",
     "animation",
     "gamedev"
@@ -27,28 +25,15 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
-    }
+    },
+    "./schema.json": "./schema.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "schema.json"
   ],
-  "dependencies": {
-    "@spritebuddy/core": "^0.3.0"
-  },
-  "peerDependencies": {
-    "phaser": ">=3.60.0 <5"
-  },
-  "peerDependenciesMeta": {
-    "phaser": {
-      "optional": true
-    }
-  },
-  "devDependencies": {
-    "phaser3": "npm:phaser@3.90.0",
-    "phaser4": "npm:phaser@4.2.1"
-  },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json && node -e \"require('node:fs').copyFileSync('../schema/spritebuddy-animations.v3.schema.json', 'schema.json')\"",
     "prepack": "npm run build",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   }

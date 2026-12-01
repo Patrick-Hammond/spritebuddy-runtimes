@@ -129,7 +129,7 @@ has pivot `(px, py)` and whose offset is `(ox, oy)`:
 4. For a trimmed frame, draw its pixels at its full-frame top-left plus the trim's `(x, y)`.
 
 `@spritebuddy/core`'s `partsOf` returns exactly this list, and every runtime is tested against
-the tables in [`fixtures/`](../fixtures): for each fixture, which frame shows at a set of times
+the tables in [`schema/fixtures/`](../schema/fixtures): for each fixture, which frame shows at a set of times
 and where every part is drawn, plus, for animations with events, which events a set of ticks fire.
 
 ## Normal maps

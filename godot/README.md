@@ -59,5 +59,5 @@ the event `jump` on its take-off frame and `land` on its landing frame, and the 
 godot --headless --path godot -s tests/run_tests.gd
 ```
 
-They check the shared golden tables in `fixtures/`, the file checks and the example scene. CI
+They check the shared golden tables in `schema/fixtures/`, the file checks and the example scene. CI
 runs them in Godot 4.3 and 4.5 when started by hand.
