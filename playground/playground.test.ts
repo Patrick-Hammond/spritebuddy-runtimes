@@ -73,6 +73,18 @@ describe('example assets', () => {
   });
 });
 
+describe('the playground pages', () => {
+  it('link only to files that exist (built dist/ files aside)', () => {
+    for (const page of ['index.html', 'run.html']) {
+      const html = read(`playground/${page}`).toString('utf8');
+      const links = [...html.matchAll(/(?:href|src)="(\.[^"#?]+)"/g)].map((m) => m[1]!);
+      expect(links.length, page).toBeGreaterThan(0);
+      for (const link of links.filter((l) => !/(^|\/)dist\//.test(l)))
+        expect(existsSync(join(ROOT, 'playground', link)), `${page}: ${link}`).toBe(true);
+    }
+  });
+});
+
 describe('the examples list', () => {
   it('names every example file, and every file it names exists', () => {
     const runnable = examples.filter((e) => !e.link).map((e) => e.id);
