@@ -30,8 +30,11 @@ if (process.argv.includes('--site')) {
     mkdirSync(dirname(join(SITE, path)), { recursive: true });
     cpSync(from, join(SITE, path), { recursive: true, filter });
   };
-  copy('examples', (path) => !path.endsWith('.test.ts') && !path.endsWith('.md'));
-  for (const pkg of ['core', 'pixi', 'phaser']) copy(`${pkg}/dist`);
+  // The engine folders hold runtimes and engine projects; only the built packages are needed.
+  const ENGINES = ['core', 'pixi', 'phaser', 'cocos', 'godot', 'defold', 'unity'];
+  const engine = (path) => ENGINES.some((e) => path === join(ROOT, 'examples', e));
+  copy('examples', (path) => !path.endsWith('.test.ts') && !path.endsWith('.md') && !engine(path));
+  for (const pkg of ['core', 'pixi', 'phaser']) copy(`examples/${pkg}/dist`);
   copy('node_modules/pixi8/dist/pixi.mjs');
   copy('node_modules/phaser4/dist/phaser.esm.js');
   writeFileSync(

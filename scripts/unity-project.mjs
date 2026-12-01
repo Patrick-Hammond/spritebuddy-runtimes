@@ -2,7 +2,7 @@
 // package and the example project's Assets (Unity needs them, and a package installed from git
 // can't make its own), and the example scenes, which point at those metas' GUIDs. GUIDs come
 // from each file's path, so they never change. Run after adding, moving or removing a file
-// under unity/:
+// under examples/unity/:
 //
 //   node scripts/unity-project.mjs            # adds missing metas and scenes, removes stale metas
 //   node scripts/unity-project.mjs --scenes   # also writes the scenes over any saved in Unity
@@ -15,7 +15,8 @@ import { existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync 
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+// Paths below start at unity/ (they seed the GUIDs, so they stay as they were); files live in examples/.
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', 'examples');
 const PACKAGE = 'unity/com.spritebuddy.runtime';
 const ASSETS = 'unity/examples/Assets';
 const EXAMPLES = `${ASSETS}/SpriteBuddyExamples`;
