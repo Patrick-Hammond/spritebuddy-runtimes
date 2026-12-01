@@ -50,7 +50,7 @@ jobs:
           curl -sSL -o bob.jar "https://github.com/defold/defold/releases/download/$DEFOLD/bob.jar"
           unzip -q -j bob.jar 'libexec/x86_64-linux/*' -d engine
           chmod +x engine/*
-          sudo apt-get update -q && sudo apt-get install -y -q xvfb libglu1-mesa
+          sudo apt-get update -q && sudo apt-get install -y -q xvfb libglu1-mesa libopenal1
       - name: Build the examples and the tests
         working-directory: defold
         run: |
