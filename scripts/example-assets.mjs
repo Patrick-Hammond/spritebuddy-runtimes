@@ -2,8 +2,8 @@
 //
 //   npm run examples:assets
 //
-// It writes examples/godot/examples/art/slime.png and slime.anims.json. The browser examples use
-// examples/assets instead: a real export from SpriteBuddy Pro, with a normal map and a candle.
+// It writes runtimes/godot/examples/art/slime.png and slime.anims.json. The browser examples use
+// playground/assets instead: a real export from SpriteBuddy Pro, with a normal map and a candle.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -162,7 +162,7 @@ function png({ width, height, data }) {
   ]);
 }
 
-const godotArt = join(ROOT, 'examples/godot/examples/art');
+const godotArt = join(ROOT, 'runtimes/godot/examples/art');
 mkdirSync(godotArt, { recursive: true });
 writeFileSync(join(godotArt, 'slime.png'), png(sheet));
 writeFileSync(join(godotArt, 'slime.anims.json'), JSON.stringify(file, null, 2) + '\n');

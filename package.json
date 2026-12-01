@@ -4,10 +4,10 @@
   "license": "ISC",
   "type": "module",
   "workspaces": [
-    "examples/core",
-    "examples/pixi",
-    "examples/phaser",
-    "examples/cocos"
+    "runtimes/core/package",
+    "runtimes/pixi/package",
+    "runtimes/phaser/package",
+    "runtimes/cocos/package"
   ],
   "engines": {
     "node": ">=20"
@@ -20,8 +20,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "npm run format:check && npm run typecheck && npm run test:coverage",
-    "examples": "npm run build && node scripts/build-playground.mjs && echo \"Examples at http://localhost:8080/examples/\" && esbuild --servedir=. --serve=8080",
-    "examples:assets": "node scripts/example-assets.mjs && prettier --write examples/godot/examples/art",
+    "examples": "npm run build && node scripts/build-playground.mjs && echo \"Examples at http://localhost:8080/playground/\" && esbuild --servedir=. --serve=8080",
+    "examples:assets": "node scripts/example-assets.mjs && prettier --write runtimes/godot/examples/art",
     "examples:sounds": "node scripts/example-sounds.mjs",
     "examples:site": "npm run build && node scripts/build-playground.mjs --site"
   },

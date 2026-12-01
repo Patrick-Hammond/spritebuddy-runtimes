@@ -1,0 +1,13 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "paths": {
+      "@spritebuddy/core": ["../../core/package/src/index.ts"],
+      "pixi": ["../../../node_modules/pixi8"]
+    }
+  },
+  "include": ["src", "test"]
+}
