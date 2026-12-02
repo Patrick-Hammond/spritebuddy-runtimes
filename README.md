@@ -1,6 +1,6 @@
 # SpriteBuddy runtimes
 
-Play animations exported from [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) in
+Play animations exported from [SpriteBuddy](https://github.com/colour-clash/spritebuddy) in
 your game, with per-frame timing, loop, ping-pong and play-once modes, frame offsets and layers
 played live instead of baked into the sheet, and frame events (such as `"hit"` when the sword
 lands) for your game to listen for.
@@ -20,7 +20,7 @@ Every runtime reads one file, the [runtime file](docs/format.md) (`<name>.anims.
 
 ## Getting started
 
-1. Make your sheet in [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) and export it
+1. Make your sheet in [SpriteBuddy](https://github.com/colour-clash/spritebuddy) and export it
    with **Also write `<name>.anims.json`** ticked. You get `<name>.png` and `<name>.anims.json`.
 2. Pick your runtime from the table above and follow its README.
 3. Or start from an [example](playground): a plain canvas, PixiJS 8, Phaser 4, Godot 4, Cocos

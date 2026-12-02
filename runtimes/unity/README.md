@@ -1,6 +1,6 @@
 # SpriteBuddy for Unity 6
 
-Plays [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) runtime files (`.anims.json`,
+Plays [SpriteBuddy](https://github.com/colour-clash/spritebuddy) runtime files (`.anims.json`,
 [format](../../docs/format.md)) in Unity 6, with per-frame timing, loop modes, frame offsets, live
 layers, frame events, and normal maps for URP's 2D lights.
 
@@ -14,13 +14,13 @@ In Unity, open **Window → Package Manager**, click **+ → Install package fro
 paste:
 
 ```
-https://github.com/Patrick-Hammond/spritebuddy-runtimes.git?path=/runtimes/unity/package
+https://github.com/colour-clash/spritebuddy-runtimes.git?path=/runtimes/unity/package
 ```
 
 Or add it to `Packages/manifest.json`:
 
 ```json
-"com.spritebuddy.runtime": "https://github.com/Patrick-Hammond/spritebuddy-runtimes.git?path=/runtimes/unity/package"
+"com.spritebuddy.runtime": "https://github.com/colour-clash/spritebuddy-runtimes.git?path=/runtimes/unity/package"
 ```
 
 Add `#<tag or commit>` to the URL to pin a version.

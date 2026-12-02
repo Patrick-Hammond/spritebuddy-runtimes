@@ -1,8 +1,8 @@
 # SpriteBuddy for Defold
 
-Plays [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) runtime files
+Plays [SpriteBuddy](https://github.com/colour-clash/spritebuddy) runtime files
 (`.anims.json`,
-[format](https://github.com/Patrick-Hammond/spritebuddy-runtimes/blob/main/docs/format.md)) in
+[format](https://github.com/colour-clash/spritebuddy-runtimes/blob/main/docs/format.md)) in
 Defold, with per-frame timing, loop modes, frame offsets, live layers, frame events and real-time
 lighting through the sheet's normal map. Made and tested with Defold 1.14.1.
 
@@ -15,7 +15,7 @@ Add the library zip to your `game.project` under Project → Dependencies, then 
 Libraries:
 
 ```
-https://github.com/Patrick-Hammond/spritebuddy-runtimes/releases/download/defold-v0.1.0/spritebuddy-defold-0.1.0.zip
+https://github.com/colour-clash/spritebuddy-runtimes/releases/download/defold-v0.1.0/spritebuddy-defold-0.1.0.zip
 ```
 
 Then put the export (`knight.png`, `knight.anims.json` and, from SpriteBuddy Pro, `knight_n.png`)

@@ -1,6 +1,6 @@
 # @spritebuddy/pixi
 
-Play [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) animations in **PixiJS 5.3+,
+Play [SpriteBuddy](https://github.com/colour-clash/spritebuddy) animations in **PixiJS 5.3+,
 6, 7 and 8** with one package: per-frame timing, loop, ping-pong and play-once, frame offsets,
 and layers drawn live (export with "Play layers live" so the sheet holds each frame once).
 
@@ -68,7 +68,7 @@ const slime = sheet.sprite('walk', { light: candle });
 candle.set({ x: torch.x, y: torch.y }); // move it with whatever carries it
 ```
 
-The [PixiJS examples](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/pixi/examples) are complete programs: three slimes from one
+The [PixiJS examples](https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/pixi/examples) are complete programs: three slimes from one
 sheet, one wearing a hat drawn as a live layer, and a jump on click; then a slime you move with
 the cursor keys, lit by a flickering candle's point light.
 

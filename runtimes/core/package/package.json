@@ -6,7 +6,7 @@
   "author": "Patrick Hammond",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Patrick-Hammond/spritebuddy-runtimes.git",
+    "url": "git+https://github.com/colour-clash/spritebuddy-runtimes.git",
     "directory": "runtimes/core/package"
   },
   "keywords": [

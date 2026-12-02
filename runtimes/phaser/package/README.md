@@ -1,6 +1,6 @@
 # @spritebuddy/phaser
 
-Play [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) animations in **Phaser 3.60+
+Play [SpriteBuddy](https://github.com/colour-clash/spritebuddy) animations in **Phaser 3.60+
 and Phaser 4** with one package: per-frame timing, loop, ping-pong and play-once, frame offsets,
 layers drawn live (export with "Play layers live" so the sheet holds each frame once), frame
 events, and normal-mapped lighting with Phaser's own lights.
@@ -74,7 +74,7 @@ draws flipped parts from a copy of the sheet whose normal map is mirrored to mat
 layers, rotated frames and sprites you flip with `setFlipX` / `setFlipY` or turn are all lit from
 the right side. A negative scale is not; use the flips.
 
-The [Phaser examples](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/phaser/examples)
+The [Phaser examples](https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/phaser/examples)
 are complete programs: three slimes from one sheet, one wearing a hat drawn as a live layer, and a
 jump on click; then a slime you move with the cursor keys, lit by a flickering candle's point
 light.

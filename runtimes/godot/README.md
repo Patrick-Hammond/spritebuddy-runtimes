@@ -1,7 +1,7 @@
 # SpriteBuddy for Godot 4
 
-Plays [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) runtime files
-(`.anims.json`, [format](https://github.com/Patrick-Hammond/spritebuddy-runtimes/blob/main/docs/format.md)) in Godot 4.3 or newer, with per-frame timing, loop
+Plays [SpriteBuddy](https://github.com/colour-clash/spritebuddy) runtime files
+(`.anims.json`, [format](https://github.com/colour-clash/spritebuddy-runtimes/blob/main/docs/format.md)) in Godot 4.3 or newer, with per-frame timing, loop
 modes, frame offsets and live layers.
 
 ## Install
