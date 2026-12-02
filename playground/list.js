@@ -94,7 +94,7 @@ export const groups = [
         title: 'Slime, candle and sound scenes',
         about:
           'The Godot examples are scenes in an editor project, so they run in Godot rather than here.',
-        link: 'https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/godot/examples',
+        link: 'https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/godot/examples',
       },
     ],
   },
@@ -107,7 +107,7 @@ export const groups = [
         title: 'Slime, candle and sound scenes',
         about:
           'The Cocos examples are scenes in an editor project: three slimes, a candle-lit slime, and footstep sounds played by frame events. They run in Cocos Creator rather than here.',
-        link: 'https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/cocos/examples',
+        link: 'https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/cocos/examples',
       },
     ],
   },
@@ -120,7 +120,7 @@ export const groups = [
         title: 'Slimes, candle and frame events',
         about:
           'The Defold examples are collections in an editor project, so they run in Defold rather than here.',
-        link: 'https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/defold/examples',
+        link: 'https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/defold/examples',
       },
     ],
   },
@@ -133,7 +133,7 @@ export const groups = [
         title: 'Slime, candle and sound scenes',
         about:
           'The Unity examples are scenes in an editor project (slimes, a candle-lit slime, and frame events playing sounds), so they run in Unity rather than here.',
-        link: 'https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/unity/examples',
+        link: 'https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/unity/examples',
       },
     ],
   },

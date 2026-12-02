@@ -9,7 +9,7 @@ All runtimes share one version while they are below 1.0.
   Unity keep their addon, library or package beside `examples/`. The browser playground moved to
   `playground/` and the golden fixtures to `schema/fixtures/`. npm package names and contents are
   unchanged. The Unity package's git URL is now
-  `https://github.com/Patrick-Hammond/spritebuddy-runtimes.git?path=/runtimes/unity/package`.
+  `https://github.com/colour-clash/spritebuddy-runtimes.git?path=/runtimes/unity/package`.
 - New runtime, `@spritebuddy/cocos`, for Cocos Creator 3.8: `sb.load('path/name.anims')` loads a
   runtime file with its sheet and normal map from a bundle, and `sheet.sprite(parent, animation)`
   makes a node with a `SpriteBuddySprite` component that plays it with per-frame timing, loop

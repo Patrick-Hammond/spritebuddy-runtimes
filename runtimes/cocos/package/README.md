@@ -1,6 +1,6 @@
 # @spritebuddy/cocos
 
-Play [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) animations in **Cocos Creator
+Play [SpriteBuddy](https://github.com/colour-clash/spritebuddy) animations in **Cocos Creator
 3.8**: per-frame timing, loop, ping-pong and play-once, frame offsets, layers drawn live (export
 with "Play layers live" so the sheet holds each frame once), frame events, and normal-mapped
 lighting with a candle, a torch or the sun.
@@ -86,7 +86,7 @@ flags and keep lit sprites upright. `sb.loadEffect(path?, bundle?)` loads the ef
 `spritebuddy/spritebuddy-lit` in resources); an `@property(EffectAsset)` on your component works
 too.
 
-The [Cocos example project](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/cocos/examples)
+The [Cocos example project](https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/cocos/examples)
 has three scenes: three slimes and a jump on click; a slime you move with the cursor keys, lit
 by a flickering candle; and a slime whose steps and jumps play sounds through frame events.
 

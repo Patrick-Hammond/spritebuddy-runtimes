@@ -14,9 +14,9 @@
   "license": "ISC",
   "author": {
     "name": "SpriteBuddy",
-    "url": "https://github.com/Patrick-Hammond/spritebuddy-runtimes"
+    "url": "https://github.com/colour-clash/spritebuddy-runtimes"
   },
-  "documentationUrl": "https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/unity",
-  "changelogUrl": "https://github.com/Patrick-Hammond/spritebuddy-runtimes/blob/main/runtimes/unity/package/CHANGELOG.md",
-  "licensesUrl": "https://github.com/Patrick-Hammond/spritebuddy-runtimes/blob/main/LICENSE"
+  "documentationUrl": "https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/unity",
+  "changelogUrl": "https://github.com/colour-clash/spritebuddy-runtimes/blob/main/runtimes/unity/package/CHANGELOG.md",
+  "licensesUrl": "https://github.com/colour-clash/spritebuddy-runtimes/blob/main/LICENSE"
 }

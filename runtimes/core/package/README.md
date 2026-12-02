@@ -1,7 +1,7 @@
 # @spritebuddy/core
 
-Reads [SpriteBuddy](https://github.com/Patrick-Hammond/spritebuddy) runtime files
-([format](https://github.com/Patrick-Hammond/spritebuddy-runtimes/blob/main/docs/format.md)) and works out what to draw at any moment. No
+Reads [SpriteBuddy](https://github.com/colour-clash/spritebuddy) runtime files
+([format](https://github.com/colour-clash/spritebuddy-runtimes/blob/main/docs/format.md)) and works out what to draw at any moment. No
 dependencies and no engine: [`@spritebuddy/pixi`](https://www.npmjs.com/package/@spritebuddy/pixi)
 builds on it, and you can use it with any renderer that can draw part of an image.
 
@@ -30,7 +30,7 @@ for (const part of player.parts) {
 }
 ```
 
-The [canvas example](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/runtimes/core/examples/drawing.js) is a complete program that does exactly
+The [canvas example](https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/core/examples/drawing.js) is a complete program that does exactly
 this with a 2D canvas, rotation, trim and flips included, in about 60 lines.
 
 ## API
@@ -56,6 +56,6 @@ this with a 2D canvas, rotation, trim and flips included, in about 60 lines.
 - The JSON Schema ships as `@spritebuddy/core/schema.json`.
 
 Every function is tested against the shared
-[golden tables](https://github.com/Patrick-Hammond/spritebuddy-runtimes/tree/main/schema/fixtures), the same ones the PixiJS and Godot runtimes pass.
+[golden tables](https://github.com/colour-clash/spritebuddy-runtimes/tree/main/schema/fixtures), the same ones the PixiJS and Godot runtimes pass.
 
 Licence: ISC.
