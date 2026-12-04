@@ -10,9 +10,9 @@ Every runtime reads one file, the [runtime file](docs/format.md) (`<name>.anims.
 
 | Package                                          | For                     | Status       |
 | ------------------------------------------------ | ----------------------- | ------------ |
-| [`@spritebuddy/core`](runtimes/core/package)     | any JavaScript engine   | 0.3.0 on npm |
-| [`@spritebuddy/pixi`](runtimes/pixi/package)     | PixiJS 5.3+, 6, 7 and 8 | 0.5.0 on npm |
-| [`@spritebuddy/phaser`](runtimes/phaser/package) | Phaser 3.60+ and 4      | 0.3.0 on npm |
+| [`@spritebuddy/core`](runtimes/core/package)     | any JavaScript engine   | 0.3.1 on npm |
+| [`@spritebuddy/pixi`](runtimes/pixi/package)     | PixiJS 5.3+, 6, 7 and 8 | 0.5.1 on npm |
+| [`@spritebuddy/phaser`](runtimes/phaser/package) | Phaser 3.60+ and 4      | 0.3.1 on npm |
 | [`addons/spritebuddy`](runtimes/godot)           | Godot 4.3+              | 0.3.0        |
 | [`@spritebuddy/cocos`](runtimes/cocos/package)   | Cocos Creator 3.8       | 0.5.0 on npm |
 | [`spritebuddy` library](runtimes/defold)         | Defold                  | 0.1.0 zip    |

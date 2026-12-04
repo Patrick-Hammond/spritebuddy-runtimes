@@ -1,6 +1,6 @@
 {
   "name": "@spritebuddy/core",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Reads SpriteBuddy animation files and works out what to draw at any moment. No dependencies, any engine.",
   "license": "ISC",
   "author": "Patrick Hammond",
@@ -8,6 +8,10 @@
     "type": "git",
     "url": "git+https://github.com/colour-clash/spritebuddy-runtimes.git",
     "directory": "runtimes/core/package"
+  },
+  "homepage": "https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/core/package#readme",
+  "bugs": {
+    "url": "https://github.com/colour-clash/spritebuddy-runtimes/issues"
   },
   "keywords": [
     "spritebuddy",
