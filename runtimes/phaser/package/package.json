@@ -1,6 +1,6 @@
 {
   "name": "@spritebuddy/phaser",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Play SpriteBuddy animations in Phaser 3 and 4: per-frame timing, offsets, live layers and normal-mapped lighting.",
   "license": "ISC",
   "author": "Patrick Hammond",
@@ -8,6 +8,10 @@
     "type": "git",
     "url": "git+https://github.com/colour-clash/spritebuddy-runtimes.git",
     "directory": "runtimes/phaser/package"
+  },
+  "homepage": "https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/phaser/package#readme",
+  "bugs": {
+    "url": "https://github.com/colour-clash/spritebuddy-runtimes/issues"
   },
   "keywords": [
     "spritebuddy",

@@ -4,6 +4,9 @@ All runtimes share one version while they are below 1.0.
 
 ## Unreleased
 
+- npm metadata: `@spritebuddy/core` 0.3.1, `@spritebuddy/pixi` 0.5.1 and `@spritebuddy/phaser` 0.3.1
+  point their Repository, Homepage and Issues links at `github.com/colour-clash` after the GitHub
+  account rename. No code changes. `@spritebuddy/cocos` 0.5.0 already had the new links.
 - Repo layout: one folder per engine in `runtimes/` (`core`, `pixi`, `phaser`, `cocos`, `godot`,
   `defold`, `unity`). The npm runtimes split into `package/` and `examples/`; Godot, Defold and
   Unity keep their addon, library or package beside `examples/`. The browser playground moved to

@@ -9,6 +9,10 @@
     "url": "git+https://github.com/colour-clash/spritebuddy-runtimes.git",
     "directory": "runtimes/cocos/package"
   },
+  "homepage": "https://github.com/colour-clash/spritebuddy-runtimes/tree/main/runtimes/cocos/package#readme",
+  "bugs": {
+    "url": "https://github.com/colour-clash/spritebuddy-runtimes/issues"
+  },
   "keywords": [
     "spritebuddy",
     "cocos",
